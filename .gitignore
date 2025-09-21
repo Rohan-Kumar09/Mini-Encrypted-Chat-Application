@@ -1,0 +1,6 @@
+client/node_modules/
+server/*
+
+!server/server.py
+!server/requirements.txt
+!server/README.md
