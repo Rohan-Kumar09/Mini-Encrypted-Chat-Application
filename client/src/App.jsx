@@ -2,7 +2,6 @@ import { useState, useEffect, useRef } from 'react';
 
 function App() {
   const [currentUser, setCurrentUser] = useState('');
-  const [targetUser, setTargetUser] = useState('');
   const [isLoggedIn, setIsLoggedIn] = useState(false);
   const [isConnected, setIsConnected] = useState(false);
   const [messages, setMessages] = useState([]);
@@ -36,7 +35,7 @@ function App() {
       ws.current.close();
     }
     
-    ws.current = new WebSocket(`ws://localhost:8000/ws/${currentUser}`);
+    ws.current = new WebSocket(`ws://192.168.0.51:8000/ws/${currentUser}`);
     
     ws.current.onopen = () => {
       setIsConnected(true);
@@ -91,7 +90,6 @@ function App() {
     }
     setIsLoggedIn(false);
     setIsConnected(false);
-    setTargetUser('');
     setMessages([]);
     setConnectionStatus('');
   };
