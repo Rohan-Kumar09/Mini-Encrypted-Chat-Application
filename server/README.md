@@ -16,3 +16,8 @@ A simple chat server using FastAPI.
 
 ## To run the FastAPI server, use the following command:
 `uvicorn server:app --reload`
+
+### Notes:
+
+- Using unique usernames is user's responsibility. If you use the same username from multiple clients, then messages will not be delivered to all users with your username.
+- After updating the python server code, restart the server for changes to take effect.
